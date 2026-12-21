@@ -2,7 +2,7 @@
 date: 2027-01-06
 number: 256
 title: Napa Valley, la valle che ha fatto del Cabernet un'idea americana
-description: Dal Giudizio di Parigi alla Rutherford dust, da Oakville alle 17 sottozone: come Napa è diventata la capitale del Cabernet Sauvignon fuori da Bordeaux.
+description: Dal Giudizio di Parigi alla Rutherford dust, da Oakville alle 17 sottozone. Come Napa è diventata la capitale del Cabernet fuori da Bordeaux.
 category: Territori
 cover: Napa Valley
 slug: napa-valley-cabernet

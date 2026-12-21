@@ -2,7 +2,7 @@
 date: 2027-01-08
 number: 259
 title: Che vino con polpo, calamari e seppie, dalla griglia all'umido
-description: Fritti, alla griglia, in umido o al nero: polpo, calamari e seppie chiedono vini diversi. Bianchi del Sud, rosati e qualche rosso leggero, piatto per piatto.
+description: Fritti, alla griglia, in umido o al nero, polpo, calamari e seppie chiedono vini diversi. Bianchi del Sud, rosati e rossi leggeri.
 category: Servizio
 cover: Polpo e calamari
 slug: vino-con-polpo-e-calamari

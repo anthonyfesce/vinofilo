@@ -2,7 +2,7 @@
 date: 2027-01-09
 number: 261
 title: Schiava, il rosso leggero dell'Alto Adige che torna di moda
-description: Era il vino più bevuto del Sudtirolo, poi l'hanno estirpata a centinaia di ettari. Santa Maddalena, Lago di Caldaro e la rinascita della Schiava (Vernatsch).
+description: Era il rosso più bevuto del Sudtirolo, poi l'hanno estirpata. Santa Maddalena, Lago di Caldaro e la rinascita della Schiava.
 category: Vitigni
 cover: Schiava
 slug: schiava-vernatsch

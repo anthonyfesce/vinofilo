@@ -2,7 +2,7 @@
 date: 2027-01-07
 number: 257
 title: Ortrugo, "l'altra uva" che a Piacenza fa la schiuma
-description: L'Ortrugo era l'uva da taglio della Malvasia, poi un produttore lo vinificò da solo. Guida ai bianchi frizzanti dei Colli Piacentini e alla Malvasia di Candia.
+description: L'Ortrugo era l'uva da taglio della Malvasia, poi qualcuno lo vinificò da solo. Guida ai bianchi frizzanti dei Colli Piacentini.
 category: Vitigni
 cover: Ortrugo
 slug: ortrugo-colli-piacentini
