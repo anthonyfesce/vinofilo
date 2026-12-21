@@ -2,7 +2,7 @@
 date: 2027-01-28
 number: 299
 title: Monica e Nuragus, i vini di tutti i giorni di Cagliari
-description: Un rosso leggero e un bianco salato: Monica e Nuragus sono i vini quotidiani del Campidano, quelli che in Sardegna si bevono senza farne un caso.
+description: Un rosso leggero e un bianco salato, Monica e Nuragus sono i vini quotidiani del Campidano, quelli che in Sardegna si bevono senza farne un caso.
 category: Vitigni
 cover: Monica e Nuragus
 slug: monica-e-nuragus

@@ -2,7 +2,7 @@
 date: 2027-01-30
 number: 304
 title: Blaufränkisch, il rosso che tiene insieme l'Europa centrale
-description: Austria, Ungheria, Germania, Slovenia: lo stesso vitigno con dieci nomi. Il Blaufränkisch del Burgenland, tra Leithaberg, Eisenberg e Mittelburgenland.
+description: Austria, Ungheria, Germania, Slovenia, lo stesso vitigno con dieci nomi. Il Blaufränkisch del Burgenland, tra Leithaberg, Eisenberg e Mittelburgenland.
 category: Vitigni
 cover: Blaufränkisch
 slug: blaufrankisch
