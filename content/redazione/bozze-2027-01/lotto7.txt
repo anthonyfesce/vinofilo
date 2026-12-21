@@ -1,0 +1,11 @@
+N=321 | DATE=2027-02-08 | TIPO=IT | SLUG=vino-con-gli-arancini | CAT=Servizio | INQ=notturno | TEMA=Che vino con arancini e cucina di strada siciliana: Grillo, Frappato, Etna Rosato
+N=322 | DATE=2027-02-08 | TIPO=EN | SLUG=itata-pais | CAT=Territori | INQ=interno con figure piccole | TEMA=Itata e il País: le vigne vecchie del Cile, la Listán Prieto dei missionari, vini naturali
+N=323 | DATE=2027-02-09 | TIPO=IT | SLUG=vino-con-la-pasta-al-pesto | CAT=Servizio | INQ=vista dall'alto (tavola apparecchiata) | TEMA=Che vino con il pesto genovese: basilico, aglio, pinoli; Vermentino, Pigato, bianchi liguri
+N=324 | DATE=2027-02-09 | TIPO=EN | SLUG=pancake-day-wine | CAT=Servizio | INQ=dettaglio/macro | TEMA=Shrove Tuesday (9 febbraio 2027): vini con pancake dolci e salati, tradizione inglese, Martedì grasso nel mondo
+N=325 | DATE=2027-02-10 | TIPO=IT | SLUG=vino-con-il-cacciucco | CAT=Servizio | INQ=natura morta su fondo scuro | TEMA=Che vino con cacciucco, brodetto e zuppe di pesce: rossi leggeri, rosati, bianchi strutturati
+N=326 | DATE=2027-02-10 | TIPO=EN | SLUG=torrontes-argentina | CAT=Vitigni | INQ=ritmo/ripetizione | TEMA=Torrontés: il bianco aromatico dell'Argentina, Cafayate, vigne a 2.000 metri
+N=327 | DATE=2027-02-11 | TIPO=IT | SLUG=riserva-superiore-classico | CAT=Guide | INQ=sezione | TEMA=Riserva, Superiore, Classico in etichetta: cosa vogliono dire per legge, invecchiamento minimo, zone storiche
+N=328 | DATE=2027-02-11 | TIPO=EN | SLUG=brettanomyces | CAT=Tecnica | INQ=figura umana di profilo, piccola | TEMA=Brettanomyces: difetto o carattere? Il lievito del sudore di cavallo, fenoli volatili, vini naturali
+N=329 | DATE=2027-02-12 | TIPO=IT | SLUG=franciacorta-saten | CAT=Vitigni | INQ=costa o montagna | TEMA=Il Satèn di Franciacorta: solo uve bianche, meno pressione, marchio registrato dal 1995
+N=330 | DATE=2027-02-12 | TIPO=EN | SLUG=rose-champagne | CAT=Territori | INQ=panorama | TEMA=Lo Champagne rosé: assemblaggio o saignée, perché costa di più, la storia di Veuve Clicquot 1818
+N=331 | DATE=2027-02-13 | TIPO=IT | SLUG=vino-per-san-valentino | CAT=Servizio | INQ=veduta aerea | TEMA=Che vino per San Valentino: cena a due, bollicine rosé, passiti con il dolce, rossi leggeri

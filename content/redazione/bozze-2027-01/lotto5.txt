@@ -1,0 +1,11 @@
+N=299 | DATE=2027-01-28 | TIPO=IT | SLUG=monica-e-nuragus | CAT=Vitigni | INQ=notturno | TEMA=Monica e Nuragus: i vini quotidiani della Sardegna, Cagliari e il Campidano
+N=300 | DATE=2027-01-28 | TIPO=EN | SLUG=washington-state-wine | CAT=Territori | INQ=interno con figure piccole | TEMA=Lo Stato di Washington: Columbia Valley, deserto irrigato, Walla Walla, Riesling e Cabernet
+N=301 | DATE=2027-01-29 | TIPO=IT | SLUG=coda-di-volpe-e-asprinio | CAT=Vitigni | INQ=vista dall'alto (tavola apparecchiata) | TEMA=Coda di Volpe e Asprinio di Aversa: i bianchi campani a confronto, le viti maritate alte 15 metri
+N=302 | DATE=2027-01-29 | TIPO=EN | SLUG=chablis | CAT=Territori | INQ=dettaglio/macro | TEMA=Chablis: Kimmeridgiano, Petit Chablis, premier e grand cru, gelate di primavera, Chardonnay senza legno
+N=303 | DATE=2027-01-30 | TIPO=IT | SLUG=vino-con-i-carciofi | CAT=Servizio | INQ=natura morta su fondo scuro | TEMA=Che vino con i carciofi: la cinarina e il sapore dolce, alla romana, alla giudia, fritti
+N=304 | DATE=2027-01-30 | TIPO=EN | SLUG=blaufrankisch | CAT=Vitigni | INQ=ritmo/ripetizione | TEMA=Blaufränkisch: Burgenland, Leithaberg, Lemberger; il rosso dell'Europa centrale
+N=305 | DATE=2027-01-31 | TIPO=IT | SLUG=lagrein | CAT=Vitigni | INQ=sezione | TEMA=Lagrein: il rosso di Bolzano, Gries, Kretzer rosato
+N=306 | DATE=2027-01-31 | TIPO=EN | SLUG=spatburgunder-germania | CAT=Vitigni | INQ=figura umana di profilo, piccola | TEMA=Spätburgunder: il Pinot Noir tedesco, Ahr, Baden, Pfalz, la classificazione VDP
+N=307 | DATE=2027-02-01 | TIPO=IT | SLUG=vino-con-il-fritto-misto | CAT=Servizio | INQ=costa o montagna | TEMA=Che vino con il fritto misto: di pesce, all'ascolana, alla piemontese; bollicine e bianchi acidi
+N=308 | DATE=2027-02-01 | TIPO=EN | SLUG=chinese-new-year-wine | CAT=Servizio | INQ=panorama | TEMA=Capodanno cinese (6 febbraio 2027, da verificare): vini con anatra laccata, ravioli, pesce al vapore; il rosso come colore della fortuna
+N=309 | DATE=2027-02-02 | TIPO=IT | SLUG=carricante | CAT=Vitigni | INQ=veduta aerea | TEMA=Carricante: il bianco dell'Etna, Milo, Etna Bianco Superiore, acidità e invecchiamento

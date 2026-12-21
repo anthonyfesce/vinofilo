@@ -1,0 +1,11 @@
+N=288 | DATE=2027-01-22 | TIPO=EN | SLUG=saint-vincent-tournante-2027 | CAT=Guide | INQ=notturno | TEMA=San Vincenzo patrono dei vignaioli (22 gennaio) e la Saint-Vincent Tournante 2027 in Borgogna: date e luogo da verificare
+N=289 | DATE=2027-01-23 | TIPO=IT | SLUG=gewurztraminer-termeno | CAT=Vitigni | INQ=interno con figure piccole | TEMA=Gewürztraminer e Termeno (Tramin): il nome, l'aromatico, l'abbinamento difficile
+N=290 | DATE=2027-01-23 | TIPO=EN | SLUG=languedoc-roussillon | CAT=Territori | INQ=vista dall'alto (tavola apparecchiata) | TEMA=Languedoc-Roussillon: la più grande regione viticola francese, dalla quantità alla qualità, Pic Saint-Loup, Banyuls
+N=291 | DATE=2027-01-24 | TIPO=IT | SLUG=aleatico | CAT=Vitigni | INQ=dettaglio/macro | TEMA=Aleatico: Elba, Gradoli, Puglia; il rosso dolce aromatico
+N=292 | DATE=2027-01-24 | TIPO=EN | SLUG=armenia-areni | CAT=Territori | INQ=natura morta su fondo scuro | TEMA=Armenia e la cantina più antica del mondo: la grotta Areni-1, l'Areni Noir, il vino di oggi
+N=293 | DATE=2027-01-25 | TIPO=IT | SLUG=susumaniello | CAT=Vitigni | INQ=ritmo/ripetizione | TEMA=Susumaniello: il vitigno salentino salvato dall'estinzione, rosati e rossi del Brindisino
+N=294 | DATE=2027-01-25 | TIPO=EN | SLUG=eger-bikaver | CAT=Territori | INQ=sezione | TEMA=Eger e il Bikavér (Bull's Blood): leggenda del 1552, la regione ungherese dei rossi
+N=295 | DATE=2027-01-26 | TIPO=IT | SLUG=cattedrali-sotterranee-canelli | CAT=Territori | INQ=figura umana di profilo, piccola | TEMA=Le cattedrali sotterranee di Canelli: cantine scavate nel tufo, UNESCO 2014, la nascita dello spumante italiano
+N=296 | DATE=2027-01-26 | TIPO=EN | SLUG=english-sparkling-wine | CAT=Territori | INQ=costa o montagna | TEMA=Lo spumante inglese: gesso del Sussex e del Kent, cambiamento climatico, la DOP Sussex
+N=297 | DATE=2027-01-27 | TIPO=IT | SLUG=vino-con-pasta-e-fagioli | CAT=Servizio | INQ=panorama | TEMA=Che vino con la pasta e fagioli e le minestre di legumi: rossi leggeri, bianchi strutturati
+N=298 | DATE=2027-01-27 | TIPO=EN | SLUG=xinomavro-naoussa | CAT=Vitigni | INQ=veduta aerea | TEMA=Xinomavro: il Nebbiolo greco, Naoussa e Amyndeon

@@ -1,0 +1,11 @@
+N=255 | DATE=2027-01-06 | TIPO=IT | SLUG=grechetto-umbria | CAT=Vitigni | INQ=notturno | TEMA=Grechetto: i due Grechetti (di Orvieto e di Todi), Colli Martani, Orvieto e Torgiano
+N=256 | DATE=2027-01-06 | TIPO=EN | SLUG=napa-valley-cabernet | CAT=Territori | INQ=interno con figure piccole | TEMA=Napa Valley e il Cabernet Sauvignon: AVA, Rutherford dust, Oakville, la storia dopo Parigi 1976, prezzi della terra
+N=257 | DATE=2027-01-07 | TIPO=IT | SLUG=ortrugo-colli-piacentini | CAT=Vitigni | INQ=vista dall'alto (tavola apparecchiata) | TEMA=Ortrugo e i bianchi frizzanti dei Colli Piacentini, Malvasia di Candia aromatica
+N=258 | DATE=2027-01-07 | TIPO=EN | SLUG=priorat-licorella | CAT=Territori | INQ=dettaglio/macro | TEMA=Priorat: la licorella, i cinque pionieri del 1989, Garnacha e Cariñena, DOQ
+N=259 | DATE=2027-01-08 | TIPO=IT | SLUG=vino-con-polpo-e-calamari | CAT=Servizio | INQ=natura morta su fondo scuro | TEMA=Che vino con polpo, calamari e seppie: alla griglia, in umido, fritti; bianchi del Sud, rosati
+N=260 | DATE=2027-01-08 | TIPO=EN | SLUG=ribera-del-duero | CAT=Territori | INQ=ritmo/ripetizione | TEMA=Ribera del Duero: Tinto Fino, altitudine, Vega Sicilia, la DO dal 1982
+N=261 | DATE=2027-01-09 | TIPO=IT | SLUG=schiava-vernatsch | CAT=Vitigni | INQ=sezione | TEMA=Schiava (Vernatsch): il rosso leggero dell'Alto Adige, Santa Maddalena, Lago di Caldaro, la sua rinascita
+N=262 | DATE=2027-01-09 | TIPO=EN | SLUG=barossa-old-vines | CAT=Territori | INQ=figura umana di profilo, piccola | TEMA=Barossa Valley e le vigne più vecchie del mondo: Old Vine Charter, Shiraz e Grenache, la fillossera mai arrivata
+N=263 | DATE=2027-01-10 | TIPO=IT | SLUG=vino-con-la-cassoeula | CAT=Servizio | INQ=costa o montagna | TEMA=Che vino con la cassoeula e i piatti invernali lombardi: Bonarda, Oltrepò, Valtellina, bollicine
+N=264 | DATE=2027-01-10 | TIPO=EN | SLUG=willamette-valley-pinot-noir | CAT=Territori | INQ=panorama | TEMA=Willamette Valley e il Pinot Noir dell'Oregon: David Lett, la Borgogna in America, AVA nuove
+N=265 | DATE=2027-01-11 | TIPO=IT | SLUG=ciliegiolo | CAT=Vitigni | INQ=veduta aerea | TEMA=Ciliegiolo: il rosso di Maremma e Narni, parente del Sangiovese, vino da bere fresco

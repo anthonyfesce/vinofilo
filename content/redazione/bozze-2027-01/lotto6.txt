@@ -1,0 +1,11 @@
+N=310 | DATE=2027-02-02 | TIPO=EN | SLUG=rutherglen-muscat | CAT=Vitigni | INQ=notturno | TEMA=Rutherglen Muscat: il vino dolce fortificato australiano, la classificazione in quattro livelli
+N=311 | DATE=2027-02-03 | TIPO=IT | SLUG=vino-con-i-dolci-di-carnevale | CAT=Servizio | INQ=interno con figure piccole | TEMA=Che vino con chiacchiere, frittelle, castagnole e tortelli di Carnevale: Moscato, Brachetto, passiti leggeri
+N=312 | DATE=2027-02-03 | TIPO=EN | SLUG=moldova-cricova | CAT=Territori | INQ=vista dall'alto (tavola apparecchiata) | TEMA=Moldova: le cantine sotterranee di Cricova e Mileștii Mici, 120 km di gallerie, collezione Guinness
+N=313 | DATE=2027-02-04 | TIPO=IT | SLUG=vino-cucina-veneziana | CAT=Servizio | INQ=dettaglio/macro | TEMA=Che vino con sarde in saor, baccalà mantecato e cicchetti: l'ombra veneziana, Soave, Prosecco
+N=314 | DATE=2027-02-04 | TIPO=EN | SLUG=central-otago-pinot-noir | CAT=Territori | INQ=natura morta su fondo scuro | TEMA=Central Otago: il Pinot Noir più a sud del mondo, Bannockburn, Gibbston
+N=315 | DATE=2027-02-05 | TIPO=IT | SLUG=slow-wine-fair-2027 | CAT=Guide | INQ=ritmo/ripetizione | TEMA=Slow Wine Fair 2027 a Bologna: date da verificare sul sito ufficiale, cosa aspettarsi, vino buono pulito e giusto
+N=316 | DATE=2027-02-05 | TIPO=EN | SLUG=chianti-classico-collection-2027 | CAT=Guide | INQ=sezione | TEMA=Chianti Classico Collection 2027 a Firenze e le anteprime toscane di febbraio: date da verificare
+N=317 | DATE=2027-02-06 | TIPO=IT | SLUG=vino-con-il-pesce-azzurro | CAT=Servizio | INQ=figura umana di profilo, piccola | TEMA=Che vino con alici, sardine, sgombro: grassi e iodio; Verdicchio, Vermentino, rosati
+N=318 | DATE=2027-02-06 | TIPO=EN | SLUG=baga-bairrada | CAT=Vitigni | INQ=costa o montagna | TEMA=Baga e la Bairrada: il rosso tannico portoghese, Luis Pato, bollicine della Bairrada
+N=319 | DATE=2027-02-07 | TIPO=IT | SLUG=spumante-rose | CAT=Guide | INQ=panorama | TEMA=Lo spumante rosé italiano: Franciacorta Rosé, Trento, Oltrepò Cruasé, Prosecco Rosé dal 2020
+N=320 | DATE=2027-02-07 | TIPO=EN | SLUG=cremant | CAT=Territori | INQ=veduta aerea | TEMA=Crémant: Alsazia, Borgogna, Loira, Limoux; il metodo dello Champagne a un terzo del prezzo

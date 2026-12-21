@@ -1,0 +1,11 @@
+N=266 | DATE=2027-01-11 | TIPO=EN | SLUG=cava-e-corpinnat | CAT=Territori | INQ=notturno | TEMA=Cava e le alternative: Penedès, Corpinnat, Clàssic Penedès, Xarel·lo, come si leggono le etichette
+N=267 | DATE=2027-01-12 | TIPO=IT | SLUG=bonarda-e-croatina | CAT=Vitigni | INQ=interno con figure piccole | TEMA=Bonarda dell'Oltrepò e Croatina: il nome che crea confusione, frizzante e fermo, Gutturnio
+N=268 | DATE=2027-01-12 | TIPO=EN | SLUG=txakoli | CAT=Territori | INQ=vista dall'alto (tavola apparecchiata) | TEMA=Txakoli: il bianco basco versato dall'alto, Hondarrabi Zuri, le tre DO, i pintxos
+N=269 | DATE=2027-01-13 | TIPO=IT | SLUG=pignoletto | CAT=Vitigni | INQ=dettaglio/macro | TEMA=Pignoletto e i Colli Bolognesi: Grechetto Gentile, DOCG, frizzante e spumante
+N=270 | DATE=2027-01-13 | TIPO=EN | SLUG=douro-vini-rossi-secchi | CAT=Territori | INQ=natura morta su fondo scuro | TEMA=Il Douro oltre il Porto: rossi secchi, Touriga Nacional, terrazze di scisto, la rinascita dagli anni Novanta
+N=271 | DATE=2027-01-14 | TIPO=IT | SLUG=vino-con-il-ragu | CAT=Servizio | INQ=ritmo/ripetizione | TEMA=Che vino con il ragù: bolognese, napoletano, di salsiccia; Sangiovese, Lambrusco, Aglianico
+N=272 | DATE=2027-01-14 | TIPO=EN | SLUG=sherry-fino-manzanilla-oloroso | CAT=Vitigni | INQ=sezione | TEMA=Lo Sherry spiegato: fino, manzanilla, amontillado, oloroso, PX, la flor e la solera
+N=273 | DATE=2027-01-15 | TIPO=IT | SLUG=verduzzo-e-ramandolo | CAT=Vitigni | INQ=figura umana di profilo, piccola | TEMA=Verduzzo friulano e Ramandolo, la prima DOCG del Friuli, il dolce dei colli di Nimis
+N=274 | DATE=2027-01-15 | TIPO=EN | SLUG=alentejo-talha | CAT=Territori | INQ=costa o montagna | TEMA=Alentejo e il vino di talha: anfore romane ancora in uso, la DOC Vinho de Talha, l'11 novembre
+N=275 | DATE=2027-01-16 | TIPO=IT | SLUG=vino-con-la-trippa | CAT=Servizio | INQ=panorama | TEMA=Che vino con la trippa: alla romana, alla fiorentina (lampredotto), alla milanese (busecca)
+N=276 | DATE=2027-01-16 | TIPO=EN | SLUG=tasmania-sparkling | CAT=Territori | INQ=veduta aerea | TEMA=Tasmania e le bollicine australiane: clima fresco, Pinot Noir e Chardonnay, metodo tradizionale

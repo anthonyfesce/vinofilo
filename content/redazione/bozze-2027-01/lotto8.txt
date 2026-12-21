@@ -1,0 +1,11 @@
+N=332 | DATE=2027-02-13 | TIPO=EN | SLUG=valpolicella-ripasso | CAT=Territori | INQ=notturno | TEMA=Ripasso: il vino rifermentato sulle vinacce dell'Amarone, tra Valpolicella e Amarone, prezzi e stili
+N=333 | DATE=2027-02-14 | TIPO=IT | SLUG=malvasia-istriana | CAT=Vitigni | INQ=interno con figure piccole | TEMA=Malvasia istriana: il Carso, l'Isonzo, l'Istria croata e slovena, bianchi minerali
+N=334 | DATE=2027-02-14 | TIPO=EN | SLUG=turchia-anatolia | CAT=Territori | INQ=vista dall'alto (tavola apparecchiata) | TEMA=La Turchia e il vino: Anatolia culla della vite, Öküzgözü e Boğazkere, leggi e produzione di oggi
+N=335 | DATE=2027-02-15 | TIPO=IT | SLUG=vino-con-la-porchetta | CAT=Servizio | INQ=dettaglio/macro | TEMA=Che vino con la porchetta: di Ariccia (IGP), umbra, marchigiana; rossi freschi e bollicine
+N=336 | DATE=2027-02-15 | TIPO=EN | SLUG=sonoma-coast | CAT=Territori | INQ=natura morta su fondo scuro | TEMA=Sonoma: Russian River, Sonoma Coast, Pinot e Chardonnay della nebbia, differenze con Napa
+N=337 | DATE=2027-02-16 | TIPO=IT | SLUG=carema-nebbiolo | CAT=Territori | INQ=ritmo/ripetizione | TEMA=Carema: il Nebbiolo di montagna ai confini con la Valle d'Aosta, pergole di pietra, la cantina dei produttori
+N=338 | DATE=2027-02-16 | TIPO=EN | SLUG=brasile-serra-gaucha | CAT=Territori | INQ=sezione | TEMA=Il Brasile del vino: Serra Gaúcha, spumanti, immigrati italiani, Vale dos Vinhedos
+N=339 | DATE=2027-02-17 | TIPO=IT | SLUG=vino-e-legumi | CAT=Servizio | INQ=figura umana di profilo, piccola | TEMA=Che vino con ceci, lenticchie, fave e piatti vegetali: proteine vegetali e tannini
+N=340 | DATE=2027-02-17 | TIPO=EN | SLUG=koshu-giappone | CAT=Vitigni | INQ=costa o montagna | TEMA=Koshu: l'uva del Giappone, Yamanashi, mille anni di storia, vini delicati con il sushi
+N=341 | DATE=2027-02-18 | TIPO=IT | SLUG=vino-con-il-polpettone | CAT=Servizio | INQ=panorama | TEMA=Che vino con polpettone, polpette e cucina di casa: rossi quotidiani
+N=342 | DATE=2027-02-18 | TIPO=EN | SLUG=bordeaux-en-primeur-spiegati | CAT=Guide | INQ=veduta aerea | TEMA=Gli en primeur di Bordeaux spiegati: la campagna di primavera, i négociants, la Place de Bordeaux, perché è in crisi

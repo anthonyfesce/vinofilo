@@ -1,0 +1,11 @@
+N=277 | DATE=2027-01-17 | TIPO=IT | SLUG=vino-e-maiale-sant-antonio | CAT=Servizio | INQ=notturno | TEMA=Sant'Antonio Abate (17 gennaio) e il maiale: salsicce, costine, porchetta, cotiche; vini rossi e frizzanti
+N=278 | DATE=2027-01-17 | TIPO=EN | SLUG=finger-lakes-riesling | CAT=Territori | INQ=interno con figure piccole | TEMA=Finger Lakes: il Riesling dello Stato di New York, Konstantin Frank, i laghi glaciali
+N=279 | DATE=2027-01-18 | TIPO=IT | SLUG=kerner-sylvaner-valle-isarco | CAT=Vitigni | INQ=vista dall'alto (tavola apparecchiata) | TEMA=Valle Isarco: Kerner, Sylvaner, Grüner, l'abbazia di Novacella, bianchi di montagna
+N=280 | DATE=2027-01-18 | TIPO=EN | SLUG=pinotage-sudafrica | CAT=Vitigni | INQ=dettaglio/macro | TEMA=Pinotage: l'incrocio di Stellenbosch del 1925, Abraham Perold, amato e odiato
+N=281 | DATE=2027-01-19 | TIPO=IT | SLUG=vino-con-la-ribollita | CAT=Servizio | INQ=natura morta su fondo scuro | TEMA=Che vino con ribollita, pappa al pomodoro e zuppe toscane: Chianti giovane, rossi leggeri
+N=282 | DATE=2027-01-19 | TIPO=EN | SLUG=hunter-valley-semillon | CAT=Territori | INQ=ritmo/ripetizione | TEMA=Hunter Valley Semillon: il bianco che a 12 gradi invecchia vent'anni, senza legno
+N=283 | DATE=2027-01-20 | TIPO=IT | SLUG=bombino-nero-castel-del-monte | CAT=Vitigni | INQ=sezione | TEMA=Bombino Nero e Castel del Monte: il rosato DOCG, Uva di Troia, il castello di Federico II
+N=284 | DATE=2027-01-20 | TIPO=EN | SLUG=cote-rotie-hermitage | CAT=Territori | INQ=figura umana di profilo, piccola | TEMA=Il Rodano settentrionale: Côte-Rôtie, Hermitage, Cornas, Condrieu; Syrah e Viognier sui pendii
+N=285 | DATE=2027-01-21 | TIPO=IT | SLUG=vino-in-anfora-italia | CAT=Tecnica | INQ=costa o montagna | TEMA=Il vino in anfora in Italia: terracotta, cocciopesto, gres; Gravner e la Georgia; cosa cambia davvero
+N=286 | DATE=2027-01-21 | TIPO=EN | SLUG=cru-beaujolais | CAT=Territori | INQ=panorama | TEMA=I dieci cru del Beaujolais: Morgon, Fleurie, Moulin-à-Vent, lontano dal Nouveau
+N=287 | DATE=2027-01-22 | TIPO=IT | SLUG=vino-con-gli-arrosticini | CAT=Servizio | INQ=veduta aerea | TEMA=Che vino con gli arrosticini: Montepulciano d'Abruzzo, Cerasuolo, Pecorino; la tradizione abruzzese
