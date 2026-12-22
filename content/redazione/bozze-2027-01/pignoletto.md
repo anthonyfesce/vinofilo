@@ -6,7 +6,7 @@ description: Dal 2014 l'uva si chiama Grechetto Gentile e il nome Pignoletto res
 category: Vitigni
 cover: Pignoletto
 slug: pignoletto
-illustrazione: An extreme close-up of a single compact bunch of ripe Grechetto Gentile grapes hanging on the vine in the Bologna hills at early morning, the tight cone-shaped cluster recalling a small pine cone, golden-green berries with a faint bloom, tiny dew drops and a few freckles of russet on the skins. In the soft middle distance, a curling tendril, a yellowing vine leaf with fine veins. In the far blurred background, the hazy outline of the green hills and a pale September sky. Golden greens, honey yellows and soft morning light.
+illustrazione: The hills south of Bologna on an early September morning, seen from the edge of a vineyard at eye level. In the near foreground on the left, one vine branch with two compact small bunches of golden-green Grechetto Gentile grapes and broad leaves starting to yellow, painted in simple flat gouache shapes. In the middle ground, green rows running down the slope to a stone farmhouse with a row of cypresses and two small pickers with crates, seen from behind. In the background, soft layered hills, pale clay badlands and, far away on its hill, the round domed sanctuary of San Luca above the city in haze. Golden green, honey yellow, clay grey, terracotta and pale blue.
 ---
 
 A Bologna, chi ordina un bianco al banco di un'osteria si sente spesso rispondere con una domanda: "Pignoletto?". È il vino che accompagna la mortadella tagliata a cubetti, i crescentini fritti, gli aperitivi sotto i portici. Per molti è solo il frizzante di casa. Dietro quel bicchiere c'è però una storia di nomi, di genetica e di regole che dice parecchio su come si difende oggi un vino territoriale.

@@ -6,7 +6,7 @@ description: Cava, Corpinnat, Clàssic Penedès e Xarel·lo. Perché il metodo c
 category: Territori
 cover: Cava
 slug: cava-e-corpinnat
-illustrazione: A winter night in the Penedès near Sant Sadurní d'Anoia. In the foreground, the open wooden door of an old stone masia cellar spills warm lamplight onto the gravel, where a small table holds a tall flute of pale gold sparkling wine with fine bubbles beside a lantern. In the middle ground, rows of bare gnarled Xarel·lo vines run away under silver moonlight, their shadows long on the pale soil. In the background, the jagged silhouette of the Montserrat massif stands against a deep blue starry sky. Deep indigo, silver and warm amber tones.
+illustrazione: The Penedès near Sant Sadurní d'Anoia at first light on a clear winter morning, seen from a slightly raised viewpoint. In the near foreground, two rows of old gnarled bare Xarel·lo bush vines on pale stony soil touched with frost. In the middle ground, a large old stone masia farmhouse with a round-arched doorway, a tiled roof and tall palm trees, and a small figure pushing a wooden cart loaded with bottles towards the door. In the background, the jagged pinnacles of the Montserrat massif glowing pale pink above a band of mist. Cream, slate blue, rose, ochre and deep green.
 ---
 
 Chi beve bollicine spagnole fino a pochi anni fa doveva ricordarsi una parola sola: Cava. Oggi, davanti a uno scaffale ben fornito, ne servono almeno tre. Accanto al Cava ci sono il Clàssic Penedès e Corpinnat, e tutti e tre nascono più o meno sulle stesse colline a sud-ovest di Barcellona, con le stesse uve e lo stesso metodo della rifermentazione in bottiglia. La differenza sta nelle regole, e soprattutto in una lite che in Catalogna va avanti da più di dieci anni.
