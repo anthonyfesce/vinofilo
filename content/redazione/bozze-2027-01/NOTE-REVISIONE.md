@@ -61,3 +61,4 @@ Formula vietata "calice sul muretto davanti al panorama": verificata assente.
 - Da generare con seed 222 (prompt nuovo gia' nel front matter, ComfyUI si e' chiuso a meta'): ortrugo-colli-piacentini, priorat-licorella, vino-con-polpo-e-calamari. Le 111 di questi tre sono scartate.
 - Workflow pronti nella cartella output di ComfyUI: fixitinpost/vinofilo/_wf_2027-01/.
 - 22.12.2026: Anthony ha approvato le 7 illustrazioni pronte, installate in assets/img. Nascetta e Rioja spostati nel sito in tutte le lingue, escono da soli il 5.1.
+- 22.12.2026 sera: tutte le 90 illustrazioni sono in assets/img. Restano: fatti senza fonte, 88 traduzioni in 6 lingue (partenza lunedi' 28.12, decisione di Anthony), spostamento nel sito, LinkedIn.

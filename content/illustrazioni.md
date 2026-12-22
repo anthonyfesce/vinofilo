@@ -294,3 +294,8 @@ Rifatte il 9.11.2026 (il campo `illustrazione:` di ogni articolo contiene il pro
 Prompt = campo `illustrazione:` di ogni articolo + coda di stile standard, 70 step dpmpp_2m_sde_gpu.
 - seed 111: nascetta-langhe, grechetto-umbria, ribera-del-duero, schiava-vernatsch, barossa-old-vines.
 - seed 222: rioja-crianza-reserva-gran-reserva (scarabocchio nel cielo nella 111), napa-valley-cabernet (calice fuori scala nella 111).
+- Le altre 83 generate il 22.12.2026 (ComfyUI, piu' scene in un solo workflow; stessi parametri). Il campo `illustrazione:` di ogni articolo contiene il prompt usato.
+- seed 222, prompt rifatto dopo la 111: ortrugo-colli-piacentini, priorat-licorella, vino-con-polpo-e-calamari, vino-con-la-cassoeula, pignoletto, douro-vini-rossi-secchi, verduzzo-e-ramandolo, vino-con-la-trippa, vino-con-gli-arrosticini, armenia-areni, cattedrali-sotterranee-canelli, chablis, vino-con-i-carciofi, vino-con-il-fritto-misto, chinese-new-year-wine, vino-cucina-veneziana, central-otago-pinot-noir, vino-con-gli-arancini, pancake-day-wine, vino-con-il-polpettone, turchia-anatolia.
+- seed 333: cava-e-corpinnat, vino-e-maiale-sant-antonio, moldova-cricova, vino-con-i-dolci-di-carnevale, riserva-superiore-classico, vino-con-la-porchetta.
+- seed 111: tutte le altre.
+- Lezioni: le nature morte su fondo nero vengono piatte e da repertorio, meglio il piatto dentro un luogo; la parola "bottle" nel prompt (anche "bottle green") fa comparire bottiglie dove non servono; le bottiglie viste di lato rischiano finte scritte, meglio brocche; dire "tumbler" non basta, il modello mette comunque il calice.
