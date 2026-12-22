@@ -54,3 +54,9 @@ Formula vietata "calice sul muretto davanti al panorama": verificata assente.
 - Fatti confermati su fonte: Ramandolo prima DOCG FVG (2001); Bombino Nero unica DOCG solo rosato; Koshu OIV 2010 e GI Yamanashi 2013; Pais = Listan Prieto; Cava 18/30/36 mesi; Gravner vendemmia 2001; VOS 20 / VORS 30 anni; Bonarda argentina = Douce Noir, Uva Rara = Bonarda novarese; Gries 1925 e cantina Muri-Gries; VDP circa 200 soci; busecconi; Ottavianello = Cinsault; Rapsani = Xinomavro, Krassato, Stavroto; proposta UE sul rose' ritirata nel giugno 2009; Cote-Rotie max 20% Viognier.
 - ANCORA SENZA FONTE LETTA: uve del Gragnano e commedia di Eduardo 1959; Kerner 1929; qvevri UNESCO 2013; arrosticini 85% e Colline Teramane; Focara di Novoli; Pic Saint-Loup 658 m; gesso sotto la Manica; schiaccia briaca; carciofi Bartoshuk 1972; Hong Kong 2008 e Marselan; Exogyra virgula; anno 1547 del Pais; Malvasia in Friuli Isonzo; pergole di Donnas; Place de Bordeaux e vini italiani; sherry Fino Viejo/Manzanilla Pasada 7 anni.
 - Illustrazioni: riscritti 17 prompt (tolti tutti gli spaccati, meno notturni, una sola Stube, meno nature morte scure).
+
+## Avanzamento (22.12.2026)
+- Traduzioni de/fr/es/ru/zh/ar pronte per nascetta-langhe e rioja-crianza-reserva-gran-reserva (sottocartelle di bozze-2027-01). Le altre 88 da fare.
+- Illustrazioni generate (ComfyUI, 70 step dpmpp_2m_sde_gpu), IN ATTESA DELL'OK di Anthony, non ancora in assets/img: seed 111 nascetta-langhe, grechetto-umbria, ribera-del-duero, schiava-vernatsch, barossa-old-vines; seed 222 rioja-crianza-reserva-gran-reserva, napa-valley-cabernet.
+- Da generare con seed 222 (prompt nuovo gia' nel front matter, ComfyUI si e' chiuso a meta'): ortrugo-colli-piacentini, priorat-licorella, vino-con-polpo-e-calamari. Le 111 di questi tre sono scartate.
+- Workflow pronti nella cartella output di ComfyUI: fixitinpost/vinofilo/_wf_2027-01/.
