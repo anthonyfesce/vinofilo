@@ -2,7 +2,7 @@
 date: 2027-01-28
 number: 300
 title: Stato di Washington, il vino americano che nasce nel deserto
-description: Sei pollici di pioggia l'anno, le inondazioni di Missoula e un Riesling che batté tutti nel 1974. Lo Stato di Washington spiegato senza passare dalla California.
+description: Sei pollici di pioggia l'anno, le inondazioni di Missoula e un Riesling che batté tutti nel 1974. Lo Stato di Washington senza passare dalla California.
 category: Territori
 cover: Washington
 slug: washington-state-wine

@@ -1,5 +1,5 @@
 ---
-title: Turkish wine: Anatolia, Öküzgözü, Boğazkere and a country that barely drinks it
+title: Turkish wine: Anatolia, Öküzgözü, Boğazkere and few drinkers
 description: Anatolia is one of the cradles of the vine and Turkey has the world's fifth-largest vineyard, yet only a sliver becomes wine. Grapes, history and the law.
 slug: turkish-wine-anatolia-okuzgozu-bogazkere
 cover: Turkey

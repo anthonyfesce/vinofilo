@@ -17,7 +17,7 @@ Il nome dice già molto: Côte-Rôtie, la costa arrostita dal sole. I vigneti gu
 
 La storia è antica. Già gli autori romani lodavano i "vini di Vienne", e Ampuis compare in un documento scritto nel VI secolo. Ma il Novecento è stato durissimo: la Prima guerra mondiale svuotò le campagne, e nel 1960 restavano piantati circa 60 ettari. La rinascita è arrivata solo negli anni Ottanta, quando la domanda internazionale ha reso di nuovo conveniente lavorare a mano pendii dove nessuna macchina può salire.
 
-La particolarità della Côte-Rôtie è il Viognier. È l'unico grande rosso del Rodano settentrionale in cui la Syrah può essere affiancata da un'uva bianca, fino al 20%, tradizionalmente piantata nella stessa vigna e fermentata insieme. Nella pratica molti produttori ne usano molto meno, o nessuna, ma quel tocco aggiunge al vino un profumo floreale e una certa morbidezza. Una Côte-Rôtie classica ha profumi di viola, frutti rossi e neri, pepe, spezie, a volte olive nere e affumicato, e tannini fini.
+La particolarità della Côte-Rôtie è il Viognier. Anche altri rossi del Rodano settentrionale, a cominciare dall'Hermitage, ammettono un po' di uva bianca accanto alla Syrah, ma qui l'uva è il Viognier, il limite sale al 20% e l'uso è una vera tradizione: le due varietà sono piantate nella stessa vigna e fermentano insieme. Nella pratica molti produttori ne usano molto meno, o nessuna, ma quel tocco aggiunge al vino un profumo floreale e una certa morbidezza. Una Côte-Rôtie classica ha profumi di viola, frutti rossi e neri, pepe, spezie, a volte olive nere e affumicato, e tannini fini.
 
 ## Condrieu, il bianco salvato per un soffio
 

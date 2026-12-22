@@ -2,7 +2,7 @@
 date: 2027-02-15
 number: 335
 title: Che vino con la porchetta, da Ariccia all'Umbria alle Marche
-description: Grasso, sale, aglio, rosmarino e crosta croccante. Come scegliere il vino per la porchetta di Ariccia IGP, umbra e marchigiana, tra rossi freschi e bollicine.
+description: Grasso, sale, aglio, rosmarino e crosta croccante. Come scegliere il vino per la porchetta di Ariccia, umbra e marchigiana, tra rossi e bollicine.
 category: Servizio
 cover: Porchetta
 slug: vino-con-la-porchetta

@@ -6,7 +6,7 @@ description: Tre parole che in etichetta sembrano promesse di qualità. La legge
 category: Guide
 cover: Riserva
 slug: riserva-superiore-classico
-illustrazione: A cross-section view of a hillside winery, cut open like an architectural drawing. At the top, a band of winter vineyard rows on the slope and a small stone farmhouse under a pale sky. Below the earth line, a first vaulted cellar with large oval wooden casks, and beneath it a deeper brick-vaulted room with rows of dark bottles lying in racks and a few small barrels, lit by warm lantern light. Layers of soil, roots and stone separate the levels. Ochre, umber, deep burgundy and cream, with a muted blue sky.
+illustrazione: The quiet ageing cellar of an old Tuscan winery, seen at eye level from the foot of a stone staircase. In the near foreground on the left, a tall iron rack of dusty dark bottles lying on their sides, without labels. In the middle ground, one row of large oval oak casks and, further along, one row of small barriques, with a cellar worker seen in profile wiping the front of a cask with a cloth. In the background, a low brick vault and a small arched window with a strip of winter vineyard and pale sky. Ochre, umber, brick, deep burgundy and cream.
 ---
 
 Davanti allo scaffale, molti fanno lo stesso ragionamento: tra due bottiglie della stessa denominazione, quella con una parola in più in etichetta dev'essere migliore. Riserva, Superiore, Classico suonano come gradi militari, e in effetti qualcosa vogliono dire. Ma non sempre quello che si immagina. Sono "menzioni specifiche tradizionali", e la legge italiana le definisce con una precisione che pochi conoscono. Vale la pena leggerle una volta, perché aiutano a capire che cosa si sta comprando, e soprattutto che cosa no.

@@ -1,5 +1,5 @@
 ---
-title: What wine with Italian Carnival sweets: chiacchiere, fritters, castagnole
+title: What wine with Italian Carnival sweets: chiacchiere and fritters
 description: Italy's fried Carnival pastries call for a light sweet wine, never a dry sparkling one. Moscato, Brachetto and nimble passito wines, pastry by pastry.
 slug: wine-with-italian-carnival-sweets
 cover: Carnival sweets

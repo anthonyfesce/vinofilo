@@ -1,5 +1,5 @@
 ---
-title: What wine goes with fritto misto, from the seaside to the Marche and Piedmont
+title: What wine goes with fritto misto, from the seaside to Piedmont
 description: Fried seafood, olive all'ascolana, Piedmontese fritto misto with sweet semolina: three very different fried dishes and the right wine for each.
 slug: what-wine-goes-with-fritto-misto
 cover: Fritto misto

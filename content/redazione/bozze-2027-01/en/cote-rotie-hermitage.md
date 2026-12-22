@@ -13,7 +13,7 @@ The name says a lot already: Côte-Rôtie, the slope roasted by the sun. The vin
 
 The history is ancient. Roman authors already praised the “wines of Vienne”, and Ampuis appears in a written document in the sixth century. But the twentieth century was brutal: the First World War emptied the countryside, and by 1960 only about 60 hectares remained planted. The revival came only in the 1980s, when international demand made it worthwhile again to work by hand slopes no machine can climb.
 
-Côte-Rôtie's peculiarity is Viognier. It is the only great red of the northern Rhône in which Syrah may be joined by a white grape, up to 20%, traditionally planted in the same vineyard and fermented together. In practice many producers use much less, or none, but that touch adds a floral perfume and a certain softness. A classic Côte-Rôtie smells of violets, red and black fruit, pepper and spice, sometimes black olive and smoke, with fine tannins.
+Côte-Rôtie's peculiarity is Viognier. Other northern Rhône reds, Hermitage first among them, also allow a little white fruit alongside Syrah, but here the grape is Viognier, the ceiling rises to 20% and the habit is a real tradition: the two varieties are planted in the same vineyard and fermented together. In practice many producers use much less, or none, but that touch adds a floral perfume and a certain softness. A classic Côte-Rôtie smells of violets, red and black fruit, pepper and spice, sometimes black olive and smoke, with fine tannins.
 
 ## Condrieu, the white saved by a whisker
 

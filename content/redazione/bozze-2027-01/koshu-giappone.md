@@ -2,11 +2,11 @@
 date: 2027-02-17
 number: 340
 title: Koshu, l'uva del Giappone che fa bianchi da sushi
-description: Un'uva dalla buccia rosa arrivata in Giappone forse lungo la Via della Seta, il distretto di Yamanashi ai piedi del Fuji e un bianco delicato fatto per la cucina giapponese.
+description: Un'uva rosa arrivata in Giappone forse lungo la Via della Seta, le vigne di Yamanashi ai piedi del Fuji e un bianco delicato per la cucina giapponese.
 category: Vitigni
 cover: Koshu
 slug: koshu-giappone
-illustrazione: A wide mountain view across the Kofu basin in Yamanashi in early autumn. In the foreground, a vineyard trained on high flat overhead trellises, with bunches of pale pink-lilac Koshu grapes hanging beneath a canopy of green and yellow leaves, a small wooden harvest crate on the ground. In the middle ground, patchwork of vineyards and orchards, low farmhouses with dark tiled roofs and a small red torii gate among trees. In the background, the snow-capped cone of Mount Fuji rising above blue foothills under a clear pale sky. On a low wooden bench at the side of the vineyard, a single glass of very pale straw-yellow white wine. Soft greens, dusty blues, pink and cream.
+illustrazione: A Koshu vineyard near Katsunuma in Yamanashi in early autumn, seen at eye level from beneath the high flat overhead trellis. In the near foreground, large loose bunches of pale pink-lilac Koshu grapes hanging from the canopy, some covered by small plain white paper hats. In the middle ground, a grower in a straw hat and indigo work clothes seen from behind, with a wooden crate, among the thin posts of the trellis. In the background, low farmhouses with dark tiled roofs, blue foothills and the snow-capped cone of Mount Fuji under a clear pale sky. Soft green, lilac pink, indigo, cream and dusty blue.
 ---
 
 Il Giappone non è il primo paese che viene in mente quando si parla di vino, e i giapponesi stessi per secoli hanno preferito il sakè. Eppure nel cuore dell'isola di Honshu, non lontano da Tokyo, c'è un'uva che i viticoltori locali coltivano da molto prima che il vino diventasse una moda. Si chiama Koshu, ha una buccia rosa che in autunno diventa quasi lilla, e dà uno dei bianchi più delicati del mondo. Per chi ama la cucina giapponese è un incontro quasi inevitabile.

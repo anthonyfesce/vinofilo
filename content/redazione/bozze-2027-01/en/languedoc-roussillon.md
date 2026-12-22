@@ -1,5 +1,5 @@
 ---
-title: Languedoc-Roussillon wine: France's biggest region stops counting litres
+title: Languedoc-Roussillon wine: France's giant stops counting litres
 description: France's largest vineyard has moved from bulk blending wine to appellations. Pic Saint-Loup, Banyuls and the numbers of a region in transformation.
 slug: languedoc-roussillon-wine-pic-saint-loup-banyuls
 cover: Languedoc

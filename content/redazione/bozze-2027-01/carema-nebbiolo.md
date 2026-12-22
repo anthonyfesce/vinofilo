@@ -2,7 +2,7 @@
 date: 2027-02-16
 number: 337
 title: Carema, il Nebbiolo di pietra al confine con la Valle d'Aosta
-description: Pergole sostenute da colonne di pietra, terrazze a picco sulla Dora e una cantina di produttori nata nel 1960. Il Carema è il Nebbiolo più piccolo del Piemonte.
+description: Pergole su colonne di pietra, terrazze a picco sulla Dora e una cantina di produttori del 1960. Il Carema è il Nebbiolo più piccolo del Piemonte.
 category: Territori
 cover: Carema
 slug: carema-nebbiolo

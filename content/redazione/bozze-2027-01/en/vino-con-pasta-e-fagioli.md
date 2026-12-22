@@ -1,5 +1,5 @@
 ---
-title: What wine with pasta e fagioli and bean soups? Light reds and full whites
+title: What wine with pasta e fagioli? Light reds and full whites
 description: Pasta e fagioli, ribollita, chickpea or lentil soup. Italy's legume soups look easy to pair, but they call for carefully chosen wines.
 slug: wine-with-pasta-e-fagioli-bean-soup
 cover: Pasta e fagioli

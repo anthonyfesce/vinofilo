@@ -2,7 +2,7 @@
 date: 2027-02-17
 number: 339
 title: Che vino con ceci, lenticchie e fave, la cucina vegetale a tavola
-description: Pasta e ceci, lenticchie, fave e cicoria, zuppe e piatti vegetali. Perché i legumi cambiano le regole del tannino e quali vini scegliere, dai rosati ai rossi leggeri.
+description: Pasta e ceci, lenticchie, fave e cicoria, zuppe. Perché i legumi cambiano le regole del tannino e quali vini scegliere, dai rosati ai rossi leggeri.
 category: Servizio
 cover: Legumi
 slug: vino-e-legumi

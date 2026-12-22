@@ -1,5 +1,5 @@
 ---
-title: The underground cathedrals of Canelli, birthplace of Italian sparkling wine
+title: Canelli's underground cathedrals, birthplace of Italian sparkling
 description: Beneath Canelli lie cellars carved into tufa, a UNESCO World Heritage site since 2014. Here, in the nineteenth century, Moscato learned to sparkle.
 slug: canelli-underground-cathedrals-italian-sparkling-wine
 cover: Canelli

@@ -1,5 +1,5 @@
 ---
-title: Saint-Vincent Tournante 2027: Burgundy's winegrowers' festival comes to Volnay
+title: Saint-Vincent Tournante 2027: Burgundy's wine festival in Volnay
 description: 22 January is the feast of Saint Vincent, patron of winegrowers. On 30 and 31 January 2027 the Saint-Vincent Tournante returns to Volnay after 41 years.
 slug: saint-vincent-tournante-2027-volnay-burgundy
 cover: Saint-Vincent

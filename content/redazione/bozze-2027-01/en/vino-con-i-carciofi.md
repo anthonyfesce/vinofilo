@@ -1,5 +1,5 @@
 ---
-title: What wine goes with artichokes, the dish that makes everything taste sweet
+title: What wine goes with artichokes, which make everything taste sweet
 description: Cynarin tricks the palate and makes the next sip of wine taste sweet. How to choose a glass for Roman-style, Jewish-style and fried artichokes.
 slug: what-wine-goes-with-artichokes
 cover: Artichokes

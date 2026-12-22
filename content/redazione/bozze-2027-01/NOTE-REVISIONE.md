@@ -46,3 +46,11 @@ Slow Wine Fair: 21–23.2.2027, BolognaFiere. Chianti Classico Collection: 1–2
 Prompt nel campo illustrazione:. Da rileggere tutti insieme prima di generare: troppe scene notturne (circa 1 su 6),
 due Stube altoatesine vicine (kerner 18.1, gewurztraminer 23.1), tre nature morte su fondo scuro (douro, ribollita, cacciucco).
 Formula vietata "calice sul muretto davanti al panorama": verificata assente.
+
+
+## Revisione del 21-22.12.2026 (parte 4): stato
+- Front matter: corretti tutti i 12 file IT segnalati e i 14 titoli EN oltre i 70 caratteri.
+- ERRORE TROVATO E CORRETTO (IT+EN): cote-rotie-hermitage diceva che la Cote-Rotie e' l'unico rosso del Rodano settentrionale con uva bianca; l'Hermitage ammette Marsanne e Roussanne fino al 15%.
+- Fatti confermati su fonte: Ramandolo prima DOCG FVG (2001); Bombino Nero unica DOCG solo rosato; Koshu OIV 2010 e GI Yamanashi 2013; Pais = Listan Prieto; Cava 18/30/36 mesi; Gravner vendemmia 2001; VOS 20 / VORS 30 anni; Bonarda argentina = Douce Noir, Uva Rara = Bonarda novarese; Gries 1925 e cantina Muri-Gries; VDP circa 200 soci; busecconi; Ottavianello = Cinsault; Rapsani = Xinomavro, Krassato, Stavroto; proposta UE sul rose' ritirata nel giugno 2009; Cote-Rotie max 20% Viognier.
+- ANCORA SENZA FONTE LETTA: uve del Gragnano e commedia di Eduardo 1959; Kerner 1929; qvevri UNESCO 2013; arrosticini 85% e Colline Teramane; Focara di Novoli; Pic Saint-Loup 658 m; gesso sotto la Manica; schiaccia briaca; carciofi Bartoshuk 1972; Hong Kong 2008 e Marselan; Exogyra virgula; anno 1547 del Pais; Malvasia in Friuli Isonzo; pergole di Donnas; Place de Bordeaux e vini italiani; sherry Fino Viejo/Manzanilla Pasada 7 anni.
+- Illustrazioni: riscritti 17 prompt (tolti tutti gli spaccati, meno notturni, una sola Stube, meno nature morte scure).

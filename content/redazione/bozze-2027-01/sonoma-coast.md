@@ -2,11 +2,11 @@
 date: 2027-02-15
 number: 336
 title: Sonoma, la California della nebbia che fa Pinot Nero e Chardonnay
-description: Russian River Valley, Sonoma Coast, West Sonoma Coast. Perché la contea accanto a Napa è la terra del Pinot Nero e dello Chardonnay freschi della California.
+description: Russian River Valley, Sonoma Coast, West Sonoma Coast. Perché la contea accanto a Napa è la terra di Pinot Nero e Chardonnay freschi in California.
 category: Territori
 cover: Sonoma
 slug: sonoma-coast
-illustrazione: Still life on a deep dark background, like an old Dutch painting. On a rough redwood plank, a glass of translucent light ruby red Pinot Noir and a glass of pale golden Chardonnay side by side, a plain dark bottle with a blank label behind them. Around them, a small branch of coastal redwood with its flat needles, two red-and-yellow Gravenstein apples, a few oyster shells and a scattering of grey sea salt. A soft wisp of pale mist drifts across the dark background behind the glasses. Low warm light from the left, deep shadows in burgundy and slate blue.
+illustrazione: The Sonoma Coast in California on a summer morning, seen from a high ridge. In the near foreground on the left, the thick reddish trunk and flat dark branches of a coastal redwood. In the middle ground, a small ridge-top vineyard with neat green rows in full sunlight, and a wooden barn with a grey shingle roof. In the background, a great white sea of fog filling the valleys below and covering the Pacific, with a few dark wooded hilltops rising above it like islands. Redwood rust, deep green, cream white, dusty blue and pale gold.
 ---
 
 Se Napa è la California del Cabernet, dei grandi investimenti e delle aste milionarie, Sonoma è quella della nebbia. Le due contee sono vicine, separate dalle Mayacamas Mountains, ma dal punto di vista del vino sembrano appartenere a due climi diversi. Il motivo sta a ovest, nell'oceano Pacifico freddo, che ogni pomeriggio d'estate manda nell'interno banchi di nebbia e vento. È questa nebbia che ha fatto di Sonoma una delle zone più interessanti del Nuovo Mondo per due uve che amano il fresco: il Pinot Nero e lo Chardonnay.

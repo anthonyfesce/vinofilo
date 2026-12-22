@@ -1,12 +1,12 @@
 ---
 date: 2027-01-22
 number: 288
-title: San Vincenzo e la Saint-Vincent Tournante 2027, la Borgogna sfila a Volnay
+title: Saint-Vincent Tournante 2027, la Borgogna sfila a Volnay
 description: Il 22 gennaio è San Vincenzo, patrono dei vignaioli. Il 30 e 31 gennaio 2027 la Saint-Vincent Tournante torna a Volnay dopo 41 anni.
 category: Guide
 cover: Saint-Vincent
 slug: saint-vincent-tournante-2027
-illustrazione: A winter night in the village of Volnay in Burgundy. In the foreground, a narrow cobbled lane between old stone houses, lit by warm lanterns strung across it and hung with small garlands of pale paper flowers, a few tiny figures in coats walking away. In the middle ground, the village climbs gently towards its church with a square stone bell tower, windows glowing amber. In the background, the dark slope of the Côte de Beaune vineyards with bare dormant vines in rows under a deep blue starry sky and a thin crescent moon. Deep blues, warm ochres and burgundy shadows.
+illustrazione: The Saint-Vincent procession climbing through the vineyards of Volnay at sunrise on a frosty January morning, seen from a slightly raised viewpoint on the slope. In the near foreground, bare pruned vines white with frost beside a stone wall. In the middle ground, a long winding line of small figures in dark coats and hats, seen from behind, carrying wooden statues of the saint on their shoulders and plain burgundy and gold banners without any writing. In the background, the stone village with its square church tower and the pale plain under a pink and blue winter sky. Frost white, burgundy, gold, slate and rose.
 ---
 
 Il 22 gennaio, in pieno inverno, quando nelle vigne non c'è niente da vendemmiare e quasi tutto da potare, il calendario cattolico festeggia San Vincenzo, il santo che mezza Europa del vino si è scelto come patrono. In Borgogna la festa non resta in chiesa: da quasi novant'anni ogni villaggio della Côte, a turno, apre le cantine e le strade a decine di migliaia di persone. Nel 2027 tocca a Volnay, sabato 30 e domenica 31 gennaio.

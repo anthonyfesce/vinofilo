@@ -1,5 +1,5 @@
 ---
-title: What wine with chickpeas, lentils and beans: pairing plant-based dishes
+title: What wine with chickpeas, lentils and beans: plant-based pairings
 description: Pasta e ceci, lentils, fava bean purée and vegetable stews. Why pulses change the rules for tannin, and which wines to pour, from rosé to light chilled reds.
 slug: wine-with-chickpeas-lentils-beans-pairing
 cover: Pulses

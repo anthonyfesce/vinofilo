@@ -1,5 +1,5 @@
 ---
-title: Napa Valley Cabernet Sauvignon: how a small valley made an American idea
+title: Napa Valley Cabernet: how a small valley made an American idea
 description: From the Judgment of Paris to Rutherford dust, from Oakville to 17 sub-AVAs: how Napa became the home of Cabernet Sauvignon outside Bordeaux.
 slug: napa-valley-cabernet-sauvignon-guide
 cover: Napa Valley

@@ -1,12 +1,12 @@
 ---
 date: 2027-01-05
 number: 254
-title: Rioja, crianza, reserva, gran reserva: cosa dice davvero l'etichetta
-description: Per un secolo la Rioja ha misurato la qualità in mesi di botte. Dal 2017 conta anche il luogo: zona, paese e viñedo singular. Come leggere una bottiglia.
+title: Rioja crianza, reserva e gran reserva, cosa dice davvero l'etichetta
+description: Per un secolo la Rioja ha misurato la qualità in mesi di botte. Dal 2017 conta anche il luogo, dalla zona al singolo vigneto. Come leggere una bottiglia.
 category: Territori
 cover: Rioja
 slug: rioja-crianza-reserva-gran-reserva
-illustrazione: An aerial view of the Rioja Alta valley in late autumn. Below, a patchwork of small vineyard plots in rust, ochre and faded green, divided by dirt tracks and low stone walls. In the middle, the Ebro river curving past a hill town of stone houses with a bell tower. In the distance, the long dark ridge of the Sierra de Cantabria under a wide sky with high clouds. Warm earthy tones against cool blue-grey mountains.
+illustrazione: An aerial view of the Rioja Alta valley in late autumn. In the foreground, seen from above, a patchwork of small vineyard plots in rust, ochre and faded green, divided by dirt tracks and low stone walls. In the middle ground, the Ebro river curving past a hill town of stone houses with a bell tower. In the background, the long dark rocky ridge of the Sierra de Cantabria under a wide sky with a few soft plain clouds. Warm earthy tones against cool blue-grey mountains.
 ---
 
 Pochi vini al mondo si spiegano con un calendario come la Rioja. Per decenni chi comprava una bottiglia spagnola guardava una parola sola sulla controetichetta, crianza, reserva o gran reserva, e sapeva quanti anni il vino aveva passato in cantina prima di uscire. Era un sistema semplice, onesto e un po' monotono: diceva tutto sul tempo e quasi niente sul posto. Dal 2017 le cose sono cambiate, e oggi un'etichetta di Rioja racconta due storie insieme.

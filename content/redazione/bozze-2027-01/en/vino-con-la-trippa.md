@@ -1,5 +1,5 @@
 ---
-title: What wine with tripe: Roman trippa, Florentine lampredotto and Milanese busecca
+title: What wine with tripe: Roman trippa, lampredotto and busecca
 description: Roman tripe with mint and pecorino, Florence's lampredotto, Milan's busecca with beans. Which wine to pour with each version of Italy's great tripe dishes.
 slug: what-wine-with-tripe-italian-dishes
 cover: Tripe

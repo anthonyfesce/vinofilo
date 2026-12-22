@@ -2,11 +2,11 @@
 date: 2027-02-16
 number: 338
 title: Il Brasile del vino, le bollicine degli immigrati italiani
-description: Serra Gaúcha, Vale dos Vinhedos e gli spumanti che hanno fatto conoscere il vino brasiliano. Una storia cominciata con gli immigrati italiani alla fine dell'Ottocento.
+description: Serra Gaúcha, Vale dos Vinhedos e gli spumanti che hanno fatto conoscere il vino brasiliano, nato con gli immigrati italiani di fine Ottocento.
 category: Territori
 cover: Brasile
 slug: brasile-serra-gaucha
-illustrazione: A cross-section view of a green hillside in the Serra Gaúcha, as in an old engraving cut open. In the upper third, rows of vines on a rolling slope, a wooden farmhouse with a red-tiled roof and a few tall umbrella-shaped araucaria pines against a soft misty sky. Below the surface, two thirds of the frame show the earth cut away to reveal a cellar dug into the hill: a long stone gallery lit by warm lamps, wooden riddling racks holding rows of upturned bottles, and stacks of plain unlabelled bottles lying in the dark, one small figure in a white shirt turning the bottles. Earth layers in ochre and red clay around the gallery. Green, ochre, terracotta and cream tones.
+illustrazione: The Vale dos Vinhedos in southern Brazil on a humid summer morning, seen from a hillside porch. In the near foreground on the left, the carved wooden posts and railing of an old Italian immigrants' farmhouse, with a straw hat hanging on a peg. In the middle ground, green rolling hills covered with overhead pergola vineyards, a small stone chapel and a red-earth road. In the background, tall umbrella-shaped araucaria pines standing out against layers of soft white mist and blue hills. Deep green, terracotta red, cream, dusty blue and ochre.
 ---
 
 Quando si pensa al vino sudamericano vengono in mente l'Argentina del [Malbec](/articles/2026.12.06/malbec-cahors-mendoza/), il Cile del [Carmenère](/articles/2026.12.26/carmenere-cile/), al massimo l'Uruguay del [Tannat](/articles/2027.01.01/tannat-uruguay/). Il Brasile, il paese più grande del continente, resta fuori dal quadro. Eppure nel sud del paese, sulle colline del Rio Grande do Sul, c'è una regione vinicola con una storia di quasi centocinquant'anni, nata da contadini italiani e diventata famosa per una cosa che nessuno si aspetterebbe da un paese tropicale: le bollicine.

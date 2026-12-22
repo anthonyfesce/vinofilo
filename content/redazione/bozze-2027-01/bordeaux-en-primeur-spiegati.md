@@ -2,7 +2,7 @@
 date: 2027-02-18
 number: 342
 title: Gli en primeur di Bordeaux spiegati, e perché il sistema è in crisi
-description: Comprare un vino ancora in botte: come funzionano gli en primeur, chi sono négociants e courtiers della Place de Bordeaux e perché da qualche anno il sistema non regge.
+description: Comprare un vino ancora in botte, tra négociants e courtiers della Place de Bordeaux, e perché da qualche anno il sistema degli en primeur non regge.
 category: Guide
 cover: En primeur
 slug: bordeaux-en-primeur-spiegati

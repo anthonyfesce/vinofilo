@@ -2,11 +2,11 @@
 date: 2027-02-13
 number: 332
 title: Ripasso, il Valpolicella che si fa una seconda volta sulle vinacce
-description: Il vino che riposa sulle bucce dell'Amarone: come nasce il Ripasso, cosa dice il disciplinare, perché ha avuto tanto successo e perché ora rallenta.
+description: Il vino che riposa sulle bucce dell'Amarone. Come nasce il Ripasso, cosa dice il disciplinare, perché ha avuto tanto successo e perché ora rallenta.
 category: Territori
 cover: Ripasso
 slug: valpolicella-ripasso
-illustrazione: A night scene in a Valpolicella winery courtyard in late winter. In the foreground, a stone-paved yard with a small wooden cart heaped with dark purple grape pomace, steam rising faintly into the cold air. In the middle ground, the tall arched doorway of an old stone cellar, wide open and glowing with warm amber light, revealing tall steel tanks and a single small figure in a dark coat checking a tank. In the background, terraced hills with bare pergola vines under a pale moon, and the faint scattered lights of villages in the valley towards Verona. Deep indigo, warm ochre and burgundy tones.
+illustrazione: The courtyard of an old stone winery in Valpolicella on a cold bright February morning, seen through an archway. In the near foreground on the right, a wooden vat heaped with dark purple grape skins, steaming faintly in the cold air. In the middle ground, a cellar worker in a blue jacket seen from behind, pushing a second small cart of grape skins towards a tall open doorway where large oak casks can be glimpsed. In the background, terraced hills with bare pergola vines and dry-stone walls, cypresses and a small Romanesque bell tower. Limestone cream, dark purple, slate blue and ochre.
 ---
 
 A fine gennaio, quando in Valpolicella l'Amarone viene finalmente svinato dopo mesi di appassimento e settimane di fermentazione, in cantina resta un tesoro che nessun produttore ha voglia di buttare: le vinacce. Bucce di uve rimaste a seccare nei fruttai da settembre, ancora umide di vino, cariche di colore, zuccheri residui, tannini e profumi di frutta secca. Qualcuno, a un certo punto, ha pensato di versarci sopra il Valpolicella dell'ultima vendemmia e di lasciarlo lì qualche giorno. È nato così il Ripasso, il vino che sta in mezzo tra il rosso quotidiano della valle e il suo campione da meditazione.

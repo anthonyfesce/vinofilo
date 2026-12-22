@@ -1,5 +1,5 @@
 ---
-title: Chinese New Year 2027: what wine to drink with duck, dumplings and fish
+title: Chinese New Year 2027: wine for duck, dumplings and steamed fish
 description: The Year of the Goat begins on 6 February. Roast duck, jiaozi, steamed fish and red as the colour of luck: how to pair wine with a Chinese New Year feast.
 slug: chinese-new-year-wine-pairing
 cover: Chinese New Year

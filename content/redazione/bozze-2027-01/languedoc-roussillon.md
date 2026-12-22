@@ -1,7 +1,7 @@
 ---
 date: 2027-01-23
 number: 290
-title: Languedoc-Roussillon, la Francia del vino che ha smesso di contare litri
+title: Languedoc-Roussillon, la Francia che ha smesso di contare i litri
 description: Il vigneto più grande di Francia è passato dal vino da taglio alle denominazioni. Pic Saint-Loup, Banyuls e i numeri di una regione che cambia.
 category: Territori
 cover: Languedoc

@@ -1,5 +1,5 @@
 ---
-title: Priorat: five friends, llicorella slate and the reinvention of Spanish red
+title: Priorat: five friends, llicorella slate and a Spanish red reborn
 description: Black slate, old Garnacha and Cariñena vines, five pioneers in 1989. How a poor corner of Catalonia became Spain's second top-tier appellation.
 slug: priorat-llicorella-garnacha-carinena-wine
 cover: Priorat

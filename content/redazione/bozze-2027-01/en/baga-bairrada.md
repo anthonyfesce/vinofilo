@@ -1,5 +1,5 @@
 ---
-title: Baga and Bairrada: Portugal's toughest red grape and its sparkling wines
+title: Baga and Bairrada: Portugal's toughest red and its sparkling wines
 description: Between Aveiro and Coimbra, a tannic, difficult grape gives long-lived reds and traditional-method sparkling wines. History, style and the role of Luis Pato.
 slug: baga-bairrada-portugal-red-sparkling-wine
 cover: Baga

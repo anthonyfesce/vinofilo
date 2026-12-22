@@ -6,7 +6,7 @@ description: Nel 1925 a Stellenbosch Abraham Perold incrociò Pinot Nero e Cinsa
 category: Vitigni
 cover: Pinotage
 slug: pinotage-sudafrica
-illustrazione: A close-up macro view of a single ripening Pinotage grape cluster hanging from an old bush vine in late summer. In the foreground, small tight blue-black berries dusted with pale bloom, a few still tinged violet, and a curling tendril. In the middle ground, broad vine leaves with sunlit veins and a few dry granite pebbles on the reddish earth below. In the background, softly blurred, the rounded slopes of a Stellenbosch mountain in warm afternoon haze, with a glass of deep purple-ruby red wine resting on a weathered wooden post at the edge of the frame. Rich purples, ochres and warm greens.
+illustrazione: A close view of an old Pinotage bush vine in Stellenbosch in late summer. In the near foreground, one small tight cluster of blue-black berries with a pale bloom among broad sunlit leaves and a curling tendril. In the middle ground, more low bush vines without any wires on reddish granite soil, and a white Cape Dutch farmhouse with a curved gable and thatched roof between oak trees. In the background, the jagged blue-grey Stellenbosch mountains in warm afternoon haze. Deep purple, rust, warm green, white and slate blue.
 ---
 
 Ogni paese del vino ha un vitigno che lo rappresenta, e di solito è un'uva antica, con secoli di storia e un'origine persa nella notte dei tempi. Il Sudafrica no: il suo vitigno simbolo ha una data di nascita precisa, un padre con nome e cognome e un certificato di battesimo scritto in un orto universitario. Si chiama Pinotage, ha appena compiuto cento anni, e da quasi sessanta è oggetto di una lite che non accenna a chiudersi.
