@@ -60,3 +60,4 @@ Formula vietata "calice sul muretto davanti al panorama": verificata assente.
 - Illustrazioni generate (ComfyUI, 70 step dpmpp_2m_sde_gpu), IN ATTESA DELL'OK di Anthony, non ancora in assets/img: seed 111 nascetta-langhe, grechetto-umbria, ribera-del-duero, schiava-vernatsch, barossa-old-vines; seed 222 rioja-crianza-reserva-gran-reserva, napa-valley-cabernet.
 - Da generare con seed 222 (prompt nuovo gia' nel front matter, ComfyUI si e' chiuso a meta'): ortrugo-colli-piacentini, priorat-licorella, vino-con-polpo-e-calamari. Le 111 di questi tre sono scartate.
 - Workflow pronti nella cartella output di ComfyUI: fixitinpost/vinofilo/_wf_2027-01/.
+- 22.12.2026: Anthony ha approvato le 7 illustrazioni pronte, installate in assets/img. Nascetta e Rioja spostati nel sito in tutte le lingue, escono da soli il 5.1.
