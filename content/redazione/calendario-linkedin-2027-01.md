@@ -1,6 +1,6 @@
 # LinkedIn Vinofilo: calendario degli articoli del pacchetto 2027-01
 
-Regola (23.12.2026): niente sostituzioni. Gli articoli legati a una data escono in quella data; i generici scalano nel calendario. Un post al giorno: 12:15 feriali, 11:00 sabato e domenica. Testi in programmazione solo dopo approvazione.
+Regola (23.12.2026): niente sostituzioni. Gli articoli legati a una data escono in quella data; i generici scalano nel calendario. Un post al giorno: 12:15 feriali, 11:00 sabato e domenica. Tutto programmato su Metricool il 23.12.2026; testi in post-linkedin-2027-01.md.
 Fino al 3.2 resta la coda gia' programmata; i due post che occupavano il 17.1 e il 30.1 sono stati spostati al 5.2 e al 7.2.
 
 | giorno | ora | lingua | articolo | nota |
