@@ -62,3 +62,9 @@ Formula vietata "calice sul muretto davanti al panorama": verificata assente.
 - Workflow pronti nella cartella output di ComfyUI: fixitinpost/vinofilo/_wf_2027-01/.
 - 22.12.2026: Anthony ha approvato le 7 illustrazioni pronte, installate in assets/img. Nascetta e Rioja spostati nel sito in tutte le lingue, escono da soli il 5.1.
 - 22.12.2026 sera: tutte le 90 illustrazioni sono in assets/img. Restano: fatti senza fonte, 88 traduzioni in 6 lingue (partenza lunedi' 28.12, decisione di Anthony), spostamento nel sito, LinkedIn.
+
+## 23.12.2026: articoli in pre-pubblicazione
+- Tutti i 90 articoli (IT + EN) sono in content/articles e content/i18n/en con la loro data: escono da soli, due al giorno, 5.1–18.2.2027.
+- Simulazione al 18.2.2027: 90 articoli fuori, nessun link interno o immagine mancante. Nessuna pagina futura visibile oggi.
+- Le traduzioni de/fr/es/ru/zh/ar vanno aggiunte in content/i18n/<lingua>/ prima della data di ogni articolo (dal 28.12); senza, l'articolo esce solo in IT e EN.
+- Le correzioni ai fatti senza fonte vanno fatte sui file in content/articles e content/i18n/en.
