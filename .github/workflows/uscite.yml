@@ -4,6 +4,12 @@ name: Uscite automatiche
 # pubblicazione su GitHub Pages e invio della sitemap a IndexNow.
 on:
   schedule:
+    # GitHub avvia i cron con ore di ritardo (5-8 di norma): piu' tentativi nella notte, cosi' gli
+    # articoli sono online prima dei post delle 9:00. Chi arriva dopo non trova novita' e si ferma.
+    - cron: "37 22 * * *"
+    - cron: "37 23 * * *"
+    - cron: "7 1 * * *"
+    - cron: "37 2 * * *"
     - cron: "17 5 * * *"   # 7:17 ora legale italiana, 6:17 ora solare
   workflow_dispatch:
 
