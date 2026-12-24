@@ -57,11 +57,11 @@ Formula vietata "calice sul muretto davanti al panorama": verificata assente.
 
 ## Avanzamento (22.12.2026)
 - Traduzioni de/fr/es/ru/zh/ar pronte per nascetta-langhe e rioja-crianza-reserva-gran-reserva (sottocartelle di bozze-2027-01). Le altre 88 da fare.
-- Illustrazioni generate (ComfyUI, 70 step dpmpp_2m_sde_gpu), IN ATTESA DELL'OK di Anthony, non ancora in assets/img: seed 111 nascetta-langhe, grechetto-umbria, ribera-del-duero, schiava-vernatsch, barossa-old-vines; seed 222 rioja-crianza-reserva-gran-reserva, napa-valley-cabernet.
+- Illustrazioni generate (ComfyUI, 70 step dpmpp_2m_sde_gpu), IN ATTESA DELL'OK della redazione, non ancora in assets/img: seed 111 nascetta-langhe, grechetto-umbria, ribera-del-duero, schiava-vernatsch, barossa-old-vines; seed 222 rioja-crianza-reserva-gran-reserva, napa-valley-cabernet.
 - Da generare con seed 222 (prompt nuovo gia' nel front matter, ComfyUI si e' chiuso a meta'): ortrugo-colli-piacentini, priorat-licorella, vino-con-polpo-e-calamari. Le 111 di questi tre sono scartate.
 - Workflow pronti nella cartella output di ComfyUI: fixitinpost/vinofilo/_wf_2027-01/.
-- 22.12.2026: Anthony ha approvato le 7 illustrazioni pronte, installate in assets/img. Nascetta e Rioja spostati nel sito in tutte le lingue, escono da soli il 5.1.
-- 22.12.2026 sera: tutte le 90 illustrazioni sono in assets/img. Restano: fatti senza fonte, 88 traduzioni in 6 lingue (partenza lunedi' 28.12, decisione di Anthony), spostamento nel sito, LinkedIn.
+- 22.12.2026: redazione ha approvato le 7 illustrazioni pronte, installate in assets/img. Nascetta e Rioja spostati nel sito in tutte le lingue, escono da soli il 5.1.
+- 22.12.2026 sera: tutte le 90 illustrazioni sono in assets/img. Restano: fatti senza fonte, 88 traduzioni in 6 lingue (partenza lunedi' 28.12, decisione della redazione), spostamento nel sito, LinkedIn.
 
 ## 23.12.2026: articoli in pre-pubblicazione
 - Tutti i 90 articoli (IT + EN) sono in content/articles e content/i18n/en con la loro data: escono da soli, due al giorno, 5.1–18.2.2027.

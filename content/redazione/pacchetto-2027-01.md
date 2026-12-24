@@ -1,4 +1,4 @@
-# Pacchetto 5.1–18.2.2027 (90 articoli, n. 253–342, ok di Anthony del 21.12.2026)
+# Pacchetto 5.1–18.2.2027 (90 articoli, n. 253–342, ok della redazione del 21.12.2026)
 
 Ogni giorno 2 articoli: uno IT (tema per chi vive in Italia) e uno EN (tema internazionale). Bozze in /home/claude/drafts5/ (sessione temporanea). Traduzioni in tutte le lingue attive (en, de, fr, es, ru, zh, ar). Illustrazioni con la skill immagini-vinofilo: senza assets/img/<slug>.jpg l'articolo non esce.
 

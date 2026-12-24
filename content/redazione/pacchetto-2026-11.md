@@ -1,4 +1,4 @@
-# Pacchetto 21.11.2026 – 4.1.2027 (90 articoli, deciso con Anthony l'1.11.2026)
+# Pacchetto 21.11.2026 – 4.1.2027 (90 articoli, deciso con la redazione l'1.11.2026)
 
 Ogni giorno 2 articoli: uno IT (tema per chi vive in Italia, post LinkedIn in italiano) e uno EN (tema internazionale, angolo per lettore straniero, post LinkedIn in inglese con link /en/).
 Numeri 141–230 (139–140 riservati alla patch guide 2027/Barolo). Bozze in /home/claude/drafts4/. Traduzioni in tutte le lingue ATTIVE (en, de, fr, es, ru, zh, ar).

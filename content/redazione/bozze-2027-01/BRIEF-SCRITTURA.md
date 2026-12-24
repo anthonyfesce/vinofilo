@@ -21,7 +21,7 @@ Descrivi foreground, middle ground e background con cura, come nell'esempio dell
 momento, oggetto della storia), non un paesaggio generico con un bicchiere. La formula "calice sul muretto davanti al panorama" è
 vietata. Mai mani in primo piano. Se c'è vino, il suo colore realistico e quello del vino di cui parla l'articolo.
 
-## Stile (obbligatorio, regole di Anthony)
+## Stile (obbligatorio, regole della redazione)
 - Niente trattini lunghi (— o –) come punteggiatura: usa punto, virgola, due punti o parentesi.
 - Niente formule "non è X, è Y" / "non solo X ma Y" usate per dare enfasi; niente frasi finali di una riga che ripetono il concetto;
   niente "Ecco perché", "In conclusione", "viaggio sensoriale", "nettare", "gioiello", "perla".
@@ -29,7 +29,7 @@ vietata. Mai mani in primo piano. Se c'è vino, il suo colore realistico e quell
 - Fatti: solo verificati. Se non verifichi un dato, toglilo. Mai prezzi di singole bottiglie. Niente salute.
 - Link: siti ufficiali verificati (consorzi, disciplinari, cantine citate per fatti storici, eventi) e 1–2 articoli Vinofilo già usciti
   presi da /home/claude/work/indice-articoli.txt (italiano: percorso IT; inglese: percorso EN della stessa riga). Non inventare percorsi.
-- Mai citare Another Perspective Pictures, Anthony Fesce, video, marketing.
+- Mai citare l'editore o persone della redazione, video, marketing.
 
 ## Output
 - Italiano: /home/claude/drafts5/<SLUG>.md

@@ -1,4 +1,4 @@
-# Serie "Eccellenze italiane" 12–16.12.2026 (10 articoli, richiesta di Anthony del 9.11.2026)
+# Serie "Eccellenze italiane" 12–16.12.2026 (10 articoli, richiesta della redazione del 9.11.2026)
 
 Dieci ritratti di case storiche del vino italiano, 2 al giorno dal 12 al 16 dicembre 2026, in aggiunta alle uscite del pacchetto 21.11–4.1
 (che negli stessi giorni ha i n. 183–192). Una casa per regione. Fontanafredda è fissata al 14.12, seconda del giorno.
@@ -8,7 +8,7 @@ fr Grandes maisons italiennes, es Excelencias italianas, ru Великие ви�
 Ogni attacco dice "N-esimo ritratto della serie"; in fondo a ogni articolo la sezione "## La serie completa" con i dieci titoli linkati
 nella lingua dell'articolo (l'articolo corrente in grassetto, senza link).
 
-Link: per la nuova regola di Anthony (9.11.2026) ogni articolo linka i siti ufficiali verificati della casa (storia, vini, visite),
+Link: per la nuova regola della redazione (9.11.2026) ogni articolo linka i siti ufficiali verificati della casa (storia, vini, visite),
 dei consorzi/disciplinari o enti citati, più 1–2 articoli Vinofilo già usciti. I link interni verso articoli non ancora pubblicati
 restano solo testo finché il bersaglio non esce: lo fa build.py (funzione `unlink` in build_lang), quindi i link della serie
 si accendono da soli giorno per giorno con le uscite del mattino.

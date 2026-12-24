@@ -5,7 +5,7 @@ Ogni articolo ha un'illustrazione in `assets/img/<slug>.jpg` (1536×1024, JPG q8
 Generazione: ComfyUI sul PC (Qwen-Image 2.1, http://127.0.0.1:8000, workflow ricostruibile dai metadati di un PNG v_*), 3 seed per soggetto,
 si tiene la migliore. Output in M:\AI Engine\Comfy_Files\output\fixitinpost\vinofilo\v_<slug>_<seed>_00001_.png.
 
-## Regola principale: VARIETÀ (Anthony, 06.10.2026)
+## Regola principale: VARIETÀ (redazione, 06.10.2026)
 "Non puoi farle TUTTE con un soggetto al centro." Le prime versioni (oggetto singolo al centro su fondo crema) sono state scartate:
 nei cerchi della home reggevano, nelle schede rettangolari no. Ogni illustrazione riempie tutto il riquadro e cambia inquadratura
 rispetto alle vicine. Inquadrature da alternare: panorama, veduta aerea, notturno, interno (anche con figure piccole), vista dall'alto
@@ -13,17 +13,17 @@ rispetto alle vicine. Inquadrature da alternare: panorama, veduta aerea, notturn
 figura umana (di profilo o di lato, mai mani in primo piano), costa/montagna. Per un nuovo articolo scegliere un'inquadratura diversa
 da quelle degli ultimi 4–5 articoli.
 
-## Vincolo rigido: il colore del vino (Anthony, 06.10.2026)
+## Vincolo rigido: il colore del vino (redazione, 06.10.2026)
 Il colore del vino deve essere sempre corretto e credibile (bianchi paglierino/dorati, orange ambrato, rosati dal salmone al ciliegia,
 rossi dal rubino al granato, Lambrusco violaceo, spumanti oro pallido). Mai vino verde, azzurro o di colori inventati.
 Tutto il resto (soggetto, inquadratura, surreale) è flessibile. Controllare il vino in ogni immagine prima di pubblicarla.
 Se l'articolo parla di UN vino preciso (Lacryma Christi, Grignolino, un rosato di Provenza, un vin jaune...), il vino nell'immagine
 deve avere il colore di QUEL vino: non serve la tonalità esatta, ma mai un bianco per un rosso, un rosso per un rosato, ecc. Se la
-denominazione ha più tipologie, usare quella di cui l'articolo parla di più (Lacryma Christi = rosso di Piedirosso). (Anthony, 1.11.2026)
+denominazione ha più tipologie, usare quella di cui l'articolo parla di più (Lacryma Christi = rosso di Piedirosso). (redazione, 1.11.2026)
 
-## Niente formule ripetute, niente immagini noiose (Anthony, 1.11.2026)
+## Niente formule ripetute, niente immagini noiose (redazione, 1.11.2026)
 Nel pacchetto 21.11–4.1 circa 20 prompt su 90 usavano la stessa formula "paesaggio di vigne + calice appoggiato su un muretto in
-primo piano": corrette una per una, banali viste in fila. Anthony: la qualità e lo stile non si sacrificano alla velocità.
+primo piano": corrette una per una, banali viste in fila. redazione: la qualità e lo stile non si sacrificano alla velocità.
 - Quando si scrivono i prompt di un pacchetto: rileggerli tutti insieme prima di generare; la formula "calice sul muretto/parapetto
   davanti al panorama" al massimo 1 volta ogni 10 articoli. Ogni prompt deve avere un'idea legata al tema dell'articolo (un luogo
   preciso, un momento, un oggetto della storia), non un paesaggio generico con un bicchiere.
@@ -209,7 +209,7 @@ Vin Santo rigenerato (nelle prime prove il vino veniva rosso): prompt con "trans
 | 11-20 | vin-santo-caratelli-e-pazienza | Interior of an attic with small wooden barrels lined along the beams, oblique golden light falling from a small window, seen from below, filling the whole frame, gouache style, no readable text, no hands in the foreground, a small glass in shadow holding deep amber wine. |
 | 11-20 | vino-con-i-tortellini-in-brodo | Night view of the porticoes of Bologna with light snow falling, warm lamplight pooling on the flagstones under the arches, a softly glowing trattoria window at the far end, gouache style filling the entire frame, no readable text or signs, no hands in the foreground. |
 
-## Da generare: articoli dopo-evento (riepiloghi, Anthony 06.10.2026)
+## Da generare: articoli dopo-evento (riepiloghi, redazione 06.10.2026)
 
 Ogni riepilogo ha la SUA illustrazione (niente riciclo di quella di presentazione). L'articolo viene scritto dopo l'evento;
 l'immagine si può generare prima, con questo nome. Senza immagine l'articolo resta in attesa.
@@ -242,7 +242,7 @@ Soggetti nel campo illustrazione di ciascun articolo; coda di stile e negativo s
 
 Generate il 19.10.2026 (3 seed ciascuna), tenute: italia-enoteche 111, app-marketplace 111, francia-germania 222, regno-unito-stati-uniti 333.
 
-## Regola seed (Anthony, 19.10.2026)
+## Regola seed (redazione, 19.10.2026)
 Per Vinofilo si genera SOLO il seed 111 e lo si controlla (colore del vino, scritte finte, mani, figure strane, inquadratura). Solo se ha un difetto si prova 222, poi 333/444. Nello storico la 111 era buona in 52 casi su 58. Il confronto tra 3 seed resta per Fix It In Post.
 Nota tecnica: inviando il workflow via API, il nodo QwenImage21Cache vuole anche device "auto" e dtype "default".
 
@@ -260,7 +260,7 @@ Tutte le 90 generate su ComfyUI locale (Qwen-Image 2.1, 1536×1024), salvate com
 - Seed 444 (3): chardonnay-nel-mondo (nella 111 e nella 222 compariva un calice di rosso), georgia-qvevri (vino nella ciotola rosso-bruno invece che ambrato in tutti i seed: tenuta la 444, la meno rossa; da rifare cambiando il prompt, es. "golden orange amber wine"), vesuvio-lacryma-christi (calice tagliato dal bordo in tutti i seed perché il prompt dice "at the edge of the frame": tenuta la 444, dove il calice si vede meglio; da rifare togliendo quella frase).
 - Accettate con riserva: classificazione-bordeaux-1855 (registro aperto con colonne illeggibili, richieste dal prompt), chateauneuf-du-pape (stemma sull'etichetta, senza scritte).
 
-### Seconda passata (1.11.2026 sera, dopo il commento di Anthony sulle immagini "noiosette")
+### Seconda passata (1.11.2026 sera, dopo il commento della redazione sulle immagini "noiosette")
 Rifatte con prompt nuovi 23 immagini (formula "calice sul muretto" o errori di colore), confrontate una per una con la vecchia; tenuta la nuova solo se più interessante. Il campo `illustrazione:` degli articoli sostituiti è aggiornato col prompt nuovo.
 - Sostituite con seed 555 (19): riesling-mosella-pradikat, trebbiano-d-abruzzo, mercato-fine-wine-liv-ex, malbec-cahors-mendoza, orvieto, falanghina, cerasuolo-di-vittoria-frappato, syrah-e-shiraz, picolit, jura-vin-jaune, vino-nella-letteratura-italiana, vinho-verde, vino-svizzero-chasselas, rosato-di-provenza, tintilia-del-molise, wine-paris-2027, cabernet-franc, vesuvio-lacryma-christi (ora rosso di Piedirosso a Pompei), georgia-qvevri (ora ambrato-arancio corretto).
 - Sostituite con seed 666 (2): rosso-conero-lacrima (nella 555 la Lacrima era viola fluo), pallagrello-e-casavecchia (nella 555 pianta su fondo crema vuoto).
@@ -275,8 +275,8 @@ Prompt = campo `illustrazione:` di ogni articolo + coda di stile standard; prima
 - Seed 222 con prompt ritoccato (5; il campo `illustrazione:` è aggiornato): come-si-fa-il-vino (nella 111 sezione su fondo crema vuoto: aggiunto paesaggio e cielo), vino-con-la-parmigiana-di-melanzane (scarabocchi sull'etichetta della caraffa: caraffa senza etichetta), quanti-gradi-ha-il-vino (la scaffalatura disegnava numeri: ora calici sul davanzale), secco-abboccato-amabile-dolce (vino bruno e colate dal bordo: ora oro miele), quanto-costa-lo-champagne (cantina di gesso troppo simile a ferrari-trento del 12.12: ora veduta delle colline della Champagne).
 - Seed 333 (1): prosecco-per-lo-spritz (nella 111 e nella 222 calici giganti accanto a figure piccole: ora inquadratura dal bancone del bacaro, bottiglia senza scritte).
 
-## Revisione del 9.11.2026: 50 illustrazioni rifatte, nuovo standard (Anthony, 9.11.2026)
-Anthony ha trovato molte illustrazioni in uscita "scadenti rispetto al solito": calici giganti accanto a figure piccole (Venezia), numeri sbagliati, scene surreali o ridicole, calice sul muretto ripetuto, aspetto da foto di repertorio. Le migliori secondo lui sono le immagini LinkedIn del suo profilo, perché la scena è descritta con cura piano per piano.
+## Revisione del 9.11.2026: 50 illustrazioni rifatte, nuovo standard (redazione, 9.11.2026)
+redazione ha trovato molte illustrazioni in uscita "scadenti rispetto al solito": calici giganti accanto a figure piccole (Venezia), numeri sbagliati, scene surreali o ridicole, calice sul muretto ripetuto, aspetto da foto di repertorio. Le migliori secondo lui sono le immagini LinkedIn del suo profilo, perché la scena è descritta con cura piano per piano.
 Regole da qui in poi:
 - **Elegante e pulito, niente surreale**: niente oggetti fuori scala, niente oggetti che galleggiano, niente sezioni/spaccati con cose dentro, niente metafore assurde. Tutto a grandezza naturale.
 - **Mai numeri, scritte, nomi o etichette leggibili**: niente bicchieri numerati, niente cartellini, niente nomi sulle bottiglie (etichette bianche o assenti), niente libri con righe scritte. Se compare testo finto, l'immagine è scartata.
@@ -290,7 +290,7 @@ Rifatte il 9.11.2026 (il campo `illustrazione:` di ogni articolo contiene il pro
 - seed 111: come-si-fa-il-vino, fontanafredda-barolo-serralunga, ruche-di-castagnole-monferrato, vino-con-il-salmone, bag-in-box-quanto-dura, est-est-est-montefiascone, vino-vegano-chiarifica, gattinara-e-ghemme, vino-con-la-bagna-cauda, produzione-mondiale-vino-2026, prosecco-per-lo-spritz, primitivo-e-zinfandel, quanti-gradi-ha-il-vino, classificazione-bordeaux-1855, secco-abboccato-amabile-dolce, grignolino, moscato-d-asti, malbec-cahors-mendoza, sauvignon-blanc-loira-nuova-zelanda, chenin-blanc-loira-sudafrica, rudy-kurniawan-truffa-del-vino, ferrari-trento-metodo-classico, syrah-e-shiraz, mastroberardino-taurasi-irpinia, leone-de-castris-five-roses, alsazia-vini, livio-felluga-rosazzo, rossi-del-friuli, madeira, marzemino-e-nosiola, bardolino-e-chiaretto, vino-nello-spazio, vinho-verde, raboso, aprire-bollicine-capodanno, vino-con-crudi-e-ostriche, gutturnio-colli-piacentini, liguria-pigato-rossese, tannat-uruguay, pallagrello-e-casavecchia, cabernet-franc.
 - seed 222 (prompt corretto dopo la 111): vino-con-la-parmigiana-di-melanzane (melanzane visibili), formati-bottiglia-magnum-e-oltre (bottiglione in primo piano sembrava gigante: ora cantiniere con la magnum), vin-santo-caratelli-e-pazienza, champagne-dei-vignerons, spumante-frizzante-prosecco-champagne-differenze, vino-del-ghiaccio-ice-wine (grappoli dorati), tokaji-aszu (acini appassiti), santorini-assyrtiko (viti avvolte a nido, non cesti di vimini). Bag-in-box: la 222 aveva scritte finte sulla scatola, tenuta la 111.
 
-## Pacchetto 5.1-18.2.2027 (stile approvato da Anthony il 22.12.2026)
+## Pacchetto 5.1-18.2.2027 (stile approvato dalla redazione il 22.12.2026)
 Prompt = campo `illustrazione:` di ogni articolo + coda di stile standard, 70 step dpmpp_2m_sde_gpu.
 - seed 111: nascetta-langhe, grechetto-umbria, ribera-del-duero, schiava-vernatsch, barossa-old-vines.
 - seed 222: rioja-crianza-reserva-gran-reserva (scarabocchio nel cielo nella 111), napa-valley-cabernet (calice fuori scala nella 111).
